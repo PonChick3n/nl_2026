@@ -1,0 +1,7 @@
+numpy 1.10.0
+pandas 2.1.0
+requests 2.30.0
+flask 3.0.2.1
+django 4.2.0
+fastapi 0.110.0
+scipy версия

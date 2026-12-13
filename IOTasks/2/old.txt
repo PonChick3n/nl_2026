@@ -1,0 +1,6 @@
+numpy 1.9.3
+pandas 2.1.0
+requests 2.31.0
+flask 3.0.2
+django 4.2
+pytest 7.4.0
